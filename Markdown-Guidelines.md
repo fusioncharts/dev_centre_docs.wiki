@@ -2,18 +2,18 @@
 
 # Syntax Guide
 Here’s an overview of Markdown syntax that you can use anywhere on GitHub.com or in your own text files.
-* Headers
-* Emphasis
-* Lists
-  * Unordered
-  * Ordered
-* Images
-* Links
-* Blockquotes
-* Horizontal Rule
-* Inline Code
-* Syntax Highlighting
-* Tables
+* [Headers](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#headers)
+* [Emphasis](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#emphasis)
+* [Lists](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#lists)
+  * [Unordered](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#unordered)
+  * [Ordered](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#ordered)
+* [Images](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#images)
+* [Links](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#links)
+* [Blockquotes](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#blockquotes)
+* [Horizontal Rule](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#horizontal-rule)
+* [Inline Code](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#inline-code)
+* [Syntax Highlighting](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#syntax-highlighting)
+* [Tables](https://github.com/fusioncharts/dev_centre_docs/wiki/Markdown#tables)
 
 ## Headers
 ```
