@@ -1,9 +1,9 @@
 We have developed few plugins for various tasks like embedding FusionCharts charts snippets or adding of metadata. Please find the overview of these custom plugins below - 
 
-* Chart Embed
-* JSON/XML Embed
-* Chart/JSON/XML/HTML Embed
-* Metadata
+* [Chart Embed](https://github.com/fusioncharts/dev_centre_docs/wiki/FusionCharts-Plugins#chart-embed)
+* [JSON/XML Embed](https://github.com/fusioncharts/dev_centre_docs/wiki/FusionCharts-Plugins#chartjsonxmlhtml-embed)
+* [Chart/JSON/XML/HTML Embed](https://github.com/fusioncharts/dev_centre_docs/wiki/FusionCharts-Plugins#chartjsonxmlhtml-embed)
+* [Metadata](https://github.com/fusioncharts/dev_centre_docs/wiki/FusionCharts-Plugins#metadata)
 
 ## Chart Embed
 Just by providing the Javascript snippet resource file, you will be able to render any kind of FusionCharts chart.
@@ -28,7 +28,7 @@ Page metadata such as `title`, `h1`, `description` and breadcrumbs for the page 
 ```
 ---
 title: Installing FusionCharts Suite XT via npm and Bower | FusionCharts
-description: FusionCharts Suite XT can now be downloaded via npm and Bower pacakge managers. This section is an introduction to this feature.
+description: FusionCharts Suite XT can now be downloaded via npm and Bower package managers. This section is an introduction to this feature.
 heading: Installing FusionCharts Suite XT via npm and Bower
 breadcrumb: [["Home", "/"], ["Installing FusionCharts Suite XT via npm and Bower"]]
 ---
