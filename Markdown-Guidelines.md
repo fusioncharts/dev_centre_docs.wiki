@@ -53,7 +53,7 @@ _You **can** combine them_
 
 ## Images
 ```
-![GitHub Logo](/images/logo.png)
+![GitHub Logo]({% site.baseurl %}/images/logo.png)
 Format: ![Alt Text](url)
 ```
 
