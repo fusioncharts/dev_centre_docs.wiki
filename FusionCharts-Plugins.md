@@ -25,11 +25,14 @@ To render Chart, JSON, XML and HTML all in one element, mention the source of Ja
 
 ## Metadata
 Page metadata such as `title`, `h1`, `description` and breadcrumbs for the page will be provided in the following format - 
+
 ```
 ---
 title: Installing FusionCharts Suite XT via npm and Bower | FusionCharts
 description: FusionCharts Suite XT can now be downloaded via npm and Bower package managers. This section is an introduction to this feature.
 heading: Installing FusionCharts Suite XT via npm and Bower
 breadcrumb: [["Home", "/"], ["Installing FusionCharts Suite XT via npm and Bower"]]
+feedbackWidget: `default true`
+shareWidget: `default true`
 ---
 ```
