@@ -90,15 +90,28 @@ I think you should use an
 ```
 
 ## Syntax Highlighting
-    ```javascript
-    var s = "JavaScript syntax highlighting";
-    alert(s);
-    ```
 
-    ```
-    No language indicated, so no syntax highlighting. 
-    But it will create a code block
-    ```
+|code type|alias
+|--|--
+HTML|html
+XML|xml
+SVG|svg
+CSS|css
+JAVASCRIPT|javascript
+PHP|php
+PYTHON|python
+RUBY|ruby
+PHP|php
+JAVA|java
+ASP.NET|aspnet
+C#|csharp
+
+#### example:
+<pre>
+```javascript
+console.log('Hello world')
+```
+</pre>
 
 ## Tables
 ```
