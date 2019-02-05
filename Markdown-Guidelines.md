@@ -105,6 +105,7 @@ PHP|php
 JAVA|java
 ASP.NET|aspnet
 C#|csharp
+Bash|bash
 
 #### example:
 <pre>
